@@ -7,13 +7,13 @@ rested apart, then married base-into-heart with the top added last.
 
 import os
 
-ENTRY = """Three Vials, One Glow — original inspired-by blend from the public notes only, not the commercial formula. Buy the pre-dilutions below from a perfumery supplier; measure with 1ml pipettes into three 5ml vials.
-Vial A (top, 2.0ml): Hedione 1.6, jasmine sambac absolute 10% 0.3, saffron absolute 10% 0.1.
-Vial B (heart, 3.5ml): ambroxan 20% in DPG 2.6 (the ambergris glow), Amberwood F 0.9.
-Vial C (base, 2.5ml): ethyl maltol 10% 0.8 (sugar cane), cedarwood Atlas 0.6, fir balsam absolute 50% 0.5, low-atranol oakmoss absolute 10% 0.2, DPG 0.4.
-Cap and rest the vials 48 hours. Marry C into B and shake; add A last so the saffron stays bright: 8.0ml concentrate. Blotter at 0, 10 and 60 minutes — too sweet, stir in 0.2ml more B; too sharp, 0.2ml more C.
-Dilute 1.6ml concentrate + 8.4ml perfumer's alcohol = 10ml at 16% concentrate. Macerate 21 days cool and dark, shaking daily in week one; it is ready when blotters three days apart smell the same and the alcohol sting is gone.
-Patch-test 24 hours, follow each SDS and IFRA limit, keep away from flame. Wear 2 sprays on neck and chest, do not rub. Store upright, dated, out of light."""
+ENTRY = """Three Vials, One Glow — original inspired-by blend from the public notes, not the commercial formula. Buy these pre-dilutions from a perfumery supplier; measure in ml with 1ml pipettes into three 5ml vials.
+A, top (2.0): Hedione 1.6, jasmine sambac abs. 10% 0.3, saffron abs. 10% 0.1.
+B, heart (3.5): ambroxan 20% in DPG 2.6 (ambergris glow), Amberwood F 0.9.
+C, base (2.5): ethyl maltol 10% 0.8 (sugar cane), cedarwood Atlas 0.6, fir balsam abs. 50% 0.5, low-atranol oakmoss abs. 10% 0.2, DPG 0.4.
+Rest capped 48 hours. Marry C into B, shake, add A last so saffron stays bright: 8.0ml concentrate. Blotter at 0/10/60 min — too sweet, add 0.2ml B; too sharp, 0.2ml C.
+Dilute 1.6ml concentrate + 8.4ml perfumer's alcohol = 10ml at 16%. Macerate 21 days cool/dark, shake daily week one; ready when blotters 3 days apart match and alcohol sting is gone.
+Patch-test 24h; follow SDS/IFRA limits; flammable. Wear 2 sprays neck/chest, don't rub. Store upright, dated, dark."""
 
 
 def main() -> None:
